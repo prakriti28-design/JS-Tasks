@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Js Assigment 1</h1>
+
+<script>
+
+let shoppingList = [
+    "Milk",
+    "Eggs",
+    "Bread",
+    ["Apples", "Bananas", "Oranges"],
+    ["Potatoes", "Tomatoes", "Onions"]
+];
+
+//Array Assignment Starts Here
+console.log(shoppingList[0]);
+console.log(shoppingList.push("Carrots"));
+console.log("Before pop method updation");
+console.log(shoppingList);
+console.log(shoppingList.pop());
+console.log("After pop method updation");
+console.log(shoppingList);
+console.log("Before splice method updation");
+console.log(shoppingList);
+console.log(shoppingList[4].splice(1,2,"Cucumbers","Bell Peppers"));
+console.log("After pop method updation");
+console.log(shoppingList);
+//Array Assignment Ends Here
+
+
+let student = {
+    name: "Amit",
+    age: 20,
+    grade: "A",
+    address: {
+        street: "123 Main St",
+        city: "Anytown",
+        country: "India"
+    }
+};
+
+//Object Assignment Starts Here
+console.log("Student Name is " + student.name);
+console.log(student.phone="123-456-7890");
+console.log("Student with added phone");
+console.log(student);
+console.log(delete student.grade);
+console.log("Student with deleted grade");
+console.log(student);
+console.log(student.age=21);
+console.log("Student with updated age");
+console.log(student);
+//Object Assignment Ends Here
+
+//If Statement Task 1
+console.log("If Statement Task 1");
+function numberinput(num){
+if(num > 0){
+console.log("Positive");
+}
+if (num < 0){
+console.log("Negative");
+}
+if (num == 0){
+console.log("Zero");
+}
+}
+numberinput(5);
+numberinput(-3);
+numberinput(0);
+
+//If Statement Task 2
+console.log("If Statement Task 2");
+function gradeevaluate(score){
+if(score > 90 && score <100){
+console.log("A");
+}
+else if (score > 80 && score <89){
+console.log("B");
+}
+else if (score > 70 && score <79){
+console.log("C");
+}
+else if (score > 60 && score <69){
+console.log("D");
+}
+else{
+console.log("E");
+}
+}
+gradeevaluate(91);
+gradeevaluate(81);
+gradeevaluate(71);
+gradeevaluate(61);
+gradeevaluate(51);
+
+//If Statement Task 3
+console.log("If Statement Task 3");
+function stringInputMethod(stringinput){
+if(stringinput === null || stringinput === undefined || stringinput === ""){
+console.log("Falsy");
+}
+else{
+console.log("Truthy");
+}
+}
+stringInputMethod("StringInput");
+stringInputMethod();
+
+</script>
+
+</body>
+</html> 
