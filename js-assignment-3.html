@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculate BMI</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white shadow-lg rounded-xl p-8 w-full max-w-md">
+        <h1 class="text-3xl font-bold text-center text-blue-600 mb-6" id="heading">
+            Calculate BMI
+        </h1>
+
+        <form>
+            <!-- Weight -->
+            <div class="mb-5">
+                <label for="weight" class="block text-gray-700 font-medium mb-2">
+                    Weight in (kg)
+                </label>
+                <input
+                    type="number"
+                    id="weight"
+                    placeholder="Enter your weight"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                />
+            </div>
+
+            <!-- Height -->
+            <div class="mb-6">
+                <label for="height" class="block text-gray-700 font-medium mb-2">
+                    Height in (meter)
+                </label>
+                <input
+                    type="number"                    
+                    id="height"
+                    placeholder="Enter your height"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                />
+            </div>
+
+            <!-- Button -->
+            <button
+                type="button"
+                class="w-full bg-blue-600 text-white py-2.5 rounded-lg font-semibold hover:bg-blue-700 transition duration-300"
+				id="calculateHeight" onClick="CalculateBMI()"
+            >
+                Calculate BMI
+            </button>
+        </form>
+    </div>
+
+<script>
+
+function CalculateBMI(){
+let weight = parseFloat(document.getElementById("weight").value);
+let height = parseFloat(document.getElementById("height").value);
+let text=document.getElementById("heading");
+let bmi=weight/(height*height);
+if(bmi<18.5){
+text.innerText= "You are underweight as your bmi is " + bmi;
+}
+else if(bmi>=18.5&&bmi<=24.9){
+text.innerText = "You are normal weight as your bmi is " + bmi;
+}
+else if(bmi>=25&&bmi<=29.9){
+text.innerText = "You are overweight as your bmi is " + bmi;
+}
+else if(bmi>=30&&bmi<=35){
+text.innerText = "You are obese as your bmi is " + bmi;
+}
+else{
+text.innerText = "You are severe obese as your bmi is " + bmi;
+}
+}
+</script>
+</body>
+</html>
+
+
+
